@@ -1,0 +1,40 @@
+📁 Navigation & File Managementdir : Lists all files and folders in your current directory.cd [folder] : Changes your current directory to the specified folder.cd .. : Moves up one level to the parent folder.mkdir [name] : Creates a brand new folder with your chosen name.rmdir /s [name] : Deletes a folder and everything inside of it.copy [source] [destination] : Copies a file to another location.move [source] [destination] : Moves a file or renames a folder.del [filename] : Permanently deletes a specific file.
+🌐 Network Diagnosticsipconfig : Displays your current IP address and network adapter details.ping [website/IP] : Tests your connection latency to an external server.nslookup [website] : Finds the IP address linked to a specific domain name.netstat : Shows active network connections and listening ports.
+⚙️ System Control & Managementsysteminfo : Generates a detailed report of your PC specs and OS version.tasklist : Lists every application and background process running right now.taskkill /IM [name.exe] /F : Forcefully terminates a freezing or stuck app.cls : Clears the entire screen to give you a clean workspace.shutdown /s /t 0 : Shuts down your computer immediately.help : Gives you a full list of commands or detailed info on a specific one
+to move mv file1.txt/directory
+touch-creates a file
+rm-removes
+ls-list of files in a directory
+rm -i - asks confirmation
+rm-r - deletes directory
+mkdir-makes a directory
+cp - copies (cp file1.txt directory/file1.txt)
+mv- moves (mv file1.txt directory/file1.txt)
+start- opens a file
+code- opens a file in vs code
+cat - allows to view the files in terminal
+cat > - can used to input
+> -used to input
+cat>> - adds to the next line
+less -shows the content and lets u scroll
+head-n -shows n number of line
+tail-n same as head-n
+nano - allows to edit text 
+to get out press ctrl+x
+echo "smth"-displays smth
+echo "smth"> (file)-put this in a file
+
+grep"some tetx"(filename)-searches the text in the provided file1
+touch file-{001..100}.txt creates a 100 files
+find[dirname]-name[filename] -will find the file
+find[dirname] -empty -gives all empty files
+find[dirname]"file-* -delete deltes the 100 files
+
+find . -dirname "file-*">output.txt pipes the files into the text file
+ln -s {directory][symlinkname] - symlins the entire direcotry that is slected
+(use gitbash recommended)
+tar -czvf{name.tar.gz][filename] - compresses to name.tar.gz
+tar -tzvf[filename.tar.gz] opens the file to see inside
+tar -xzvf[filename] -extracts the file
+history - shows ur history of commands.
+![id} -will run the command again from history
